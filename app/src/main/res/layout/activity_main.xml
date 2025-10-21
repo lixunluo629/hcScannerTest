@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:visibility="gone"
+        android:layout_margin="5dp"
+        android:background="#F7F7F7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center|left"
+        android:orientation="horizontal" >
+        <CheckBox
+            android:id="@+id/cb_Continuous"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dip"
+            android:text="连续扫描，间隔时间：" />
+        <EditText
+
+            android:id="@+id/et_between"
+            android:layout_width="60dip"
+            android:layout_height="wrap_content"
+            android:hint="0"
+            android:inputType="number|textNoSuggestions"
+            android:singleLine="true"
+            android:text="200" >
+        </EditText>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ms" />
+    </LinearLayout>
+    <TextView
+        android:background="#9DA19E"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+    <LinearLayout
+        android:padding="5dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ScrollView
+            android:padding="3dp"
+            android:id="@+id/sv_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <TextView
+                android:scrollbarStyle="insideOverlay"
+                android:gravity="top"
+                android:id="@+id/tv_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:singleLine="false" >
+            </TextView>
+        </ScrollView>
+
+    </LinearLayout>
+    <!-- <ScrollView
+         android:id="@+id/sv_result"
+         android:layout_width="match_parent"
+         android:layout_height="0dip"
+         android:padding="1dp"
+         android:layout_weight="1" >-->
+
+    <!-- </ScrollView>-->
+
+    <TextView
+        android:background="#9DA19E"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+
+    <LinearLayout
+        android:id="@+id/linearLayout3"
+        android:layout_width="fill_parent"
+        android:layout_height="60dip"
+        android:background="@color/cardview_dark_background"
+        android:gravity="center" >
+
+        <Button
+            android:onClick="clear"
+            android:id="@+id/btn_Clear"
+            android:layout_width="100dip"
+            android:layout_height="wrap_content"
+            android:text="清除" />
+
+        <Button
+            android:onClick="scan"
+            android:id="@+id/btn_Start"
+            android:layout_width="100dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="50dip"
+            android:text="扫描" />
+    </LinearLayout>
+
+</LinearLayout>
